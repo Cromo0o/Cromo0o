@@ -15,3 +15,10 @@ Third-semester Data Science & AI Engineering student at Escuela Politécnica Nac
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
 </span>
+
+<h4> Reach out to me at </h4>
+
+| Platform | Details |
+| :--- | :--- |
+| ![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white) | [matthew.llerena@epn.edu.ec](mailto:matthew.llerena@epn.edu.ec) |
+| ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) | `_cromo_` |
