@@ -20,5 +20,6 @@ Third-semester Data Science & AI Engineering student at Escuela Politécnica Nac
 
 | Platform | Details |
 | :--- | :--- |
-| ![Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white) | [matthew.llerena@epn.edu.ec](mailto:matthew.llerena@epn.edu.ec) |
+| ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white) | [Matthew Llerena Montoya](https://www.linkedin.com/in/matthew-llerena-montoya/) |
+| ![Outlook](https://img.shields.io/badge/Microsoft%20Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white) | [matthew.llerena@epn.edu.ec](mailto:matthew.llerena@epn.edu.ec) |
 | ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) | `_cromo_` |
